@@ -1,5 +1,7 @@
 # Zach Games
 
+A small arcade of original browser games. Play at https://larrygenet.github.io/zach-games/
+
 First game: **Z-Dash**.
 
 A neon rhythm runner. The cube runs by itself. You jump, fly, flip gravity, and score points for how far you get — especially when you skim a spike and live.
@@ -29,4 +31,12 @@ Your best score and stars stay on the device.
 
 ## What's in this repo
 
-The game logic lives in `src/game` (levels, physics, drawing, music). The screen you play is the Zach Games web app.
+The arcade is a Vite + React app. `src/games.ts` lists the games; Z-Dash's logic lives in `src/game` (levels, physics, drawing, music).
+
+```
+npm install
+npm run dev     # play locally
+npm run build   # production build
+```
+
+Every push to `main` is published to GitHub Pages automatically.
