@@ -361,7 +361,7 @@ export function ZDash() {
                   Ride the beat. Points for distance, coins, and how close you dare to skim a spike.
                 </p>
               </div>
-              <img src="/favicon.svg" alt="" className="rock size-16" width={64} height={64} />
+              <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" className="rock size-16" width={64} height={64} />
             </header>
 
             <div className="panel flex items-center justify-between px-4 py-3">
